@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "description": "Decision measures: calculate at least two measures for each decision object.",
+    "status": "FAIL",
+    "error": "Write a SELECT query (WITH ... SELECT is also allowed)."
+  },
+  "Q2": {
+    "description": "Group comparison: compare groups using at least two meaningful aggregates.",
+    "status": "FAIL",
+    "error": "Write a SELECT query (WITH ... SELECT is also allowed)."
+  },
+  "Q3": {
+    "description": "Further investigation: use CASE, a CTE/subquery, or time grouping to",
+    "status": "FAIL",
+    "error": "Write a SELECT query (WITH ... SELECT is also allowed)."
+  },
+  "Q4": {
+    "description": "Model input: return analysis-ready rows with the decision-object ID,",
+    "status": "FAIL",
+    "error": "Write a SELECT query (WITH ... SELECT is also allowed)."
+  }
+}
